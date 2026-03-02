@@ -34,10 +34,10 @@ Before going deep on security, I spent years building scalable backend services 
 
 **Languages**
 ```
-C++   ████████████████████  Production systems, performance-critical services
-Java  ████████████████████  Enterprise libraries, AWS SDK internals
-Python ███████████████░░░░  Automation, data pipelines, rapid prototyping
-Bash  ████████████░░░░░░░░  Infrastructure tooling, CI/CD
+C++    ████████████████████  Production systems, performance-critical services
+Java   ████████████████████  Enterprise libraries, AWS SDK internals
+Python ███████████████       Automation, data pipelines, rapid prototyping
+Bash   ████████████          Infrastructure tooling, CI/CD
 ```
 
 **Domains I live in**
@@ -53,14 +53,14 @@ Bash  ████████████░░░░░░░░  Infrastructu
 
 ## 🎯 Roles I'm Targeting
 
-I'm open to **Senior Engineering Manager** and **Principal/Director of Engineering** roles where I can:
+I'm open to **Engineering Manager**, **Senior Engineering Manager** and **Principal/Director of Engineering** roles where I can:
 
 - Lead teams of 8–20 engineers across multiple product areas
 - Drive technical strategy for security, identity, or platform infrastructure
 - Build engineering culture: hiring bar, career development, on-call health
 - Partner directly with product, design, and customers on roadmap
 
-If you're building something in **cloud security**, **developer infrastructure**, or **identity/authorization at scale** — [let's talk](https://www.linkedin.com/in/alshukla/).
+If you're building **Distributed systems** at scale or something in **cloud security**, **developer infrastructure**, or **identity/authorization at scale** — [let's talk](https://www.linkedin.com/in/alshukla/).
 
 ---
 
