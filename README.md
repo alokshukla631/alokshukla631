@@ -30,7 +30,7 @@ Before going deep on security, I spent years building scalable backend services 
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 **Languages**
 ```
