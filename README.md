@@ -10,7 +10,7 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
 I lead engineering teams at **Amazon Web Services** building **cloud security and identity infrastructure** — the systems that help millions of customers define, analyze, and enforce who can do what in AWS.
 
@@ -20,7 +20,7 @@ Before going deep on security, I spent years building scalable backend services 
 
 ---
 
-## 🔭 What I'm Working On
+## What I'm Working On
 
 | Project | What it does |
 |---------|-------------|
@@ -41,17 +41,17 @@ Bash   ████████████          Infrastructure tooling, CI/
 ```
 
 **Domains I live in**
-- 🔐 **Identity & Access Management** — IAM policies, Cedar, Access Analyzer, SCPs
-- ☁️  **Cloud Security** — Zero Trust, least privilege, posture management
-- 📐 **Distributed Systems** — consensus, replication, consistency models
-- 🗺️  **Geospatial** — H3 hexagonal grid, OpenStreetMap, geofencing
+- **Identity & Access Management** — IAM policies, Cedar, Access Analyzer, SCPs
+- **Cloud Security** — Zero Trust, least privilege, posture management
+- **Distributed Systems** — consensus, replication, consistency models
+- **Geospatial** — H3 hexagonal grid, OpenStreetMap, geofencing
 
 **AWS Services I've built on / with**
 `IAM` · `Access Analyzer` · `Organizations` · `CloudTrail` · `Config` · `EventBridge` · `Lambda` · `DynamoDB` · `SQS` · `Step Functions` · `CloudFormation` · `CDK`
 
 ---
 
-## 🎯 Roles I'm Targeting
+## Roles I'm Targeting
 
 I'm open to **Engineering Manager**, **Senior Engineering Manager** and **Principal/Director of Engineering** roles where I can:
 
@@ -64,7 +64,7 @@ If you're building **Distributed systems** at scale or something in **cloud secu
 
 ---
 
-## 📌 Featured Repositories
+## Featured Repositories
 
 <a href="https://github.com/alokshukla631/aws-sar-lib">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alokshukla631&repo=aws-sar-lib&theme=default" />
@@ -79,10 +79,10 @@ If you're building **Distributed systems** at scale or something in **cloud secu
 
 ---
 
-## 📫 Get in Touch
+## Get in Touch
 
-- 💼 LinkedIn: [linkedin.com/in/alshukla](https://www.linkedin.com/in/alshukla/)
-- 📍 Location: Seattle, WA
+- LinkedIn: [linkedin.com/in/alshukla](https://www.linkedin.com/in/alshukla/)
+- Location: Seattle, WA
 
 ---
 
